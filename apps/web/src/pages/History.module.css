@@ -1,0 +1,75 @@
+.page { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.page h1 { font-size: 1.75rem; }
+
+.count { color: #888; font-size: 0.9rem; }
+
+.empty { color: #bbb; }
+
+.list { display: flex; flex-direction: column; gap: 0.5rem; }
+
+.card { background: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); overflow: hidden; }
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 1rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.cardHeader:hover { background: #fafafa; }
+
+.type {
+  background: #f0f9ff;
+  color: #00adef;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.product { flex: 1; font-weight: 500; }
+
+.tokens { color: #aaa; font-size: 0.8rem; white-space: nowrap; }
+
+.date { color: #aaa; font-size: 0.8rem; white-space: nowrap; }
+
+.chevron { color: #ccc; font-size: 0.7rem; }
+
+.text {
+  padding: 1rem;
+  border-top: 1px solid #f0f0f0;
+  white-space: pre-wrap;
+  font-family: inherit;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: #333;
+  background: #fafafa;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 0.875rem;
+  color: #555;
+  margin-top: 0.5rem;
+}
+
+.pageBtn {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  transition: background 0.15s;
+}
+
+.pageBtn:hover:not(:disabled) { background: #f0f0f0; }
+
+.pageBtn:disabled { opacity: 0.4; cursor: not-allowed; }

@@ -1,0 +1,96 @@
+.page { display: flex; flex-direction: column; gap: 2rem; }
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.header h1 { font-size: 1.75rem; }
+
+.storeUrl { color: #00adef; font-size: 0.9rem; }
+
+.ctaBtn {
+  background: #00adef;
+  color: #fff;
+  padding: 0.6rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background 0.15s;
+}
+
+.ctaBtn:hover { background: #0099d6; }
+
+.section { background: #fff; border-radius: 12px; padding: 1.5rem; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+
+.section h2 { font-size: 1.1rem; margin-bottom: 1rem; }
+
+.sectionHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+
+.seeAll { color: #00adef; font-size: 0.85rem; }
+
+.error { color: #e53e3e; }
+
+.empty { color: #888; font-size: 0.9rem; }
+
+.productGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1rem; }
+
+.productCard {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.productImg { width: 100%; aspect-ratio: 1; object-fit: cover; }
+
+.productInfo { padding: 0.5rem; display: flex; flex-direction: column; gap: 0.2rem; flex: 1; }
+
+.productName { font-size: 0.85rem; font-weight: 500; }
+
+.productPrice { font-size: 0.9rem; color: #00adef; font-weight: 600; }
+
+.generateLink {
+  display: block;
+  text-align: center;
+  padding: 0.4rem;
+  font-size: 0.8rem;
+  background: #f0f9ff;
+  color: #00adef;
+  border-top: 1px solid #e0f4ff;
+  transition: background 0.15s;
+}
+
+.generateLink:hover { background: #e0f4ff; }
+
+.historyList { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+
+.historyItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.9rem;
+}
+
+.historyItem:last-child { border-bottom: none; }
+
+.historyType {
+  background: #f0f9ff;
+  color: #00adef;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.historyProduct { flex: 1; color: #333; }
+
+.historyDate { color: #aaa; font-size: 0.8rem; white-space: nowrap; }
